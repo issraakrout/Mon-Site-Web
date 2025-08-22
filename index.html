@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Mon Portfolio Etudiant</title>
+   
+</head>
+<body>
+    <nav style="display:none;">
+        <a href="#apropos">À propos</a>
+        <a href="#formations">Formation</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <div class="loader">
+        <div class="content_loader">
+            <span>ISSRA</span>
+            <span>IS</span>
+            <span>HERE</span>
+        </div>
+    </div>
+
+    <div class="portfolio" style="display:none; background-color:#ffe6f2; min-height:100vh;">
+        <header>
+            <img src="IMG_20240604_152325_901.webp" alt="Ma photo" class="photo-profil">
+            <h1>ELAKROUT ISSRA</h1>
+            <p>Étudiante en 1ère année Génie Informatique</p>
+        </header>
+
+        <section id="apropos">
+            <h2>À propos de moi</h2>
+            <p>Bonjour ! Je suis étudiante en première année d'informatique à l'Ecole Nationale d'Ingénieurs de Carthage (ENICarthage). Passionnée par la programmation et la cybersécurité. Durant mon temps libre, j'aime jouer à des jeux vidéo.</p>
+        </section>
+
+        <section id="formations">
+            <h2>Formation</h2>
+            <p><strong>Cycle Préparatoire</strong><br></p>
+            <p>IPEIM - 2022/2023</p>
+            <p>IPEIM - 2023/2024</p>
+            <p><strong>Cycle Génie Informatique</strong></p>
+            <p>ENICarthage - 2024/2025</p>
+
+        </section>
+
+        <section id="competences">
+            <h2>Compétences</h2>
+            <div class="competences">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Python</span>
+                <span>Algorithmie</span>
+                <span>c et c++</span>
+            </div>
+        </section>
+
+        <section id="projets">
+            <h2>Projets scolaires</h2>
+            <div class="projet">
+                <h3>C++ Projects :</h3>
+                <p>- Application pour la gestion d'un centre de visite technique pour les véhicules .</p>
+                <p>- Application pour la gestion d'une bibliothèque numérique .</p>
+            </div>
+            <div class="projet">
+                <h3>Jeu Python</h3>
+                <p>Développement d'un petit jeu texte</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>📧 <a href="mailto:issra.akrout.ing@email.com">issra.akrout.ing@email.com</a></p>
+            <p>📧 <a href="mailto:issra.elakrout@enicar.ucar.tn">issra.elakrout@enicar.ucar.tn</a></p>
+            <p>📞 24412212</p>
+            <button id="btn">Downoald Cv</button>
+        </section>
+        
+        <section id="contact">
+    <h2>Contactez-moi</h2>
+    <form id="contact-form">
+        <div class="form-group">
+            <label for="name">Nom :</label>
+            <input type="text" id="name" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Email :</label>
+            <input type="email" id="email" required>
+        </div>
+        <div class="form-group">
+            <label for="message">Message :</label>
+            <textarea id="message" rows="5" required></textarea>
+        </div>
+        <button type="submit">Envoyer</button>
+    </form>
+    <div id="form-status"></div>
+        </section>
+</div>
+        <footer>
+            &copy; 2025 ELAKROUT ISSRA
+        </footer>
+    </div>
+
+    <script src="./index.js"></script>
+</body>
+</html>
